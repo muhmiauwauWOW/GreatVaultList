@@ -8,7 +8,7 @@ end
 
 L["Bindings_toggle_window"] = "Toggle window"
 
-L["highestReward"] = ""
+L["highestReward"] = "Highest Reward"
 L["highestReward_tooltip_title"] = "Highest Reward"
 L["highestReward_tooltip_desc"] = "Item Level of the highest unlocked great vault reward" 
 
@@ -17,7 +17,6 @@ L["character"] = "Character"
 L["realm"] = "Realm"
 L["ilevel"] = "iLevel"
 L["keystone"] = "Keystone"
-L["highestReward"] = "Highest Reward"
 
 L["vaultStatus"] = "Unclaimed Rewards"
 
